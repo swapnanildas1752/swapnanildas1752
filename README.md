@@ -1,108 +1,37 @@
-
-
 <!-- Banner -->
 <p align="center">
   <img src="https://github.com/user-attachments/assets/78f51025-1027-4c9f-a201-e15a1e684548" alt="header" width="100%" />
 </p>
 
-<!-- Typing Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+Explorer+%7C+Deep+Learning+Enthusiast;Creative+Technologist+%7C+Problem+Solver;Always+Learning%2C+Building%2C+and+Creating" />
+  <strong>M.S. in Computer Science</strong> &nbsp;·&nbsp; Cleveland State University, 2025<br>
+  <a href="mailto:swapnanildas1752@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/swapnanildas">LinkedIn</a>
 </p>
 
+## Research interests
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=swapnanildas1752&color=blueviolet&style=flat-square" />
-</p>
+I’m interested in **computer vision** and **multimodal learning**. I’d like to study how to distinguish real features from artifacts when a model fills in missing parts of a scientific image.
 
+> Can we use images of the Sun at one wavelength to check a reconstruction at another?
 
-<div style="border: 2px solid #e0e0e0; border-radius: 20px; padding: 30px; margin: 25px 0;">
+## Selected projects
 
+**[Book recommender](https://github.com/swapnanildas1752/Book-Recommendation-System-)** &nbsp;·&nbsp; [Slides](https://github.com/swapnanildas1752/Book-Recommendation-System-/blob/main/presentation/nlp-book-2-with-references.pdf) &nbsp;·&nbsp; [Demo](https://github.com/swapnanildas1752/Book-Recommendation-System-/blob/main/demo/demo%20video.mov)  
+My teammates and I compared Word2Vec and TF-IDF for finding similar books among 5,000 Goodreads titles. We used Stable Diffusion to generate covers from the descriptions.
 
-## 👋 Introduction  
-💡 **Tech Explorer at Heart:** Fascinated by how intelligence emerges—from neural networks to the cosmos.  
-🧠 **AI & ML Enthusiast:** I build intelligent systems, optimize models, and love pushing boundaries of what machines can understand.  
-🌌 **Creative Vision:** I see technology as art—tools that help us imagine, create, and transform the world.  
-🎯 **Goal:** To craft experiences and AI systems that inspire, solve real problems, and spark curiosity.  
-📬 **Reach me:** **swapnanildas1752@gmail.com**
+**[Facial expression classifier](https://github.com/swapnanildas1752/Emotion_detection/blob/main/src/emotions.py)** &nbsp;·&nbsp; [Learning curves](https://github.com/swapnanildas1752/Emotion_detection/blob/main/imgs/accuracy.png)  
+I used a convolutional network to classify seven facial expressions in the FER2013 dataset. Validation accuracy leveled off near 63% while training accuracy kept climbing.
 
+**[News similarity search](https://github.com/swapnanildas1752/News-Similarity)** &nbsp;·&nbsp; [Sample output](https://github.com/swapnanildas1752/News-Similarity/blob/main/output.png)  
+I built a tool that takes a headline and retrieves related stories from 50,000 articles. It ranks matches using TF-IDF and cosine similarity.
 
+<details>
+<summary><strong>Fitbit data</strong> · How I spotted target leakage</summary>
 
-## 🧠 About Me
-<img src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right" width="260" alt="Night Coding"/>
+For a data mining project, we used Fitbit records to create proxy labels for mood. Our first random forest scored 100% accuracy. I found that some of its inputs came from the same rule we used to create the labels. Once I removed those inputs, the model caught only one in three examples of the less common class.
 
-- ✨ **Curiosity-driven learner** across AI, deep learning, astrophysics, and system design.  
-- 🧩 **Problem solver** who loves turning complex ideas into simple, usable solutions.  
-- 🎨 **Believer that code is creativity** — every model, every logic, every design tells a story.  
-- 🚀 **Always building** — always experimenting — always learning.
+</details>
 
-<br clear="right"/>
+## Teaching
 
-
-## 🧰 Tech Stack
-
-<p>
-
-<!-- Languages -->
-<img src="https://img.shields.io/badge/C-172B4D?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter_Notebook-F37726?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Spyder-FF0000?style=for-the-badge&logo=spyderide&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-
-</p> 
-
-
-
-## 🌐 Socials
-
-<p>
-  <a href="mailto:swapnanildas1752@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://linkedin.com/in/swapnanildas">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/swapnanildas1752">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-
-
-
- ## 📊 GitHub Stats  
-<p align="center">
-  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=swapnanildas&layout=compact&theme=radical)
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=swapnanildas1752&theme=tokyonight" width="48%">
-</p>
-
-
-
- ## 🐍 GitHub Contribution Snake  
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-</p>
-
-
-</div>
-
-
-
-
+As a **Discrete Mathematics** teaching assistant at Cleveland State, I led two problem-solving sessions each week. I also tutored calculus and statistics at the **Math Learning Center**.
