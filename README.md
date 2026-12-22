@@ -1,4 +1,4 @@
-This profile is a record of my academic work. You can find what I'm building today over at [@swapdrimo17](https://github.com/swapdrimo17).
+This is where I started. See what I'm building now at [@swapdrimo17](https://github.com/swapdrimo17).
 
 <!-- Banner -->
 <p align="center">
