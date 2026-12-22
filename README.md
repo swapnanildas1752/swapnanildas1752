@@ -1,3 +1,5 @@
+All my current projects and ongoing work are on my main GitHub account: [@swapdrimo17](https://github.com/swapdrimo17).
+
 <!-- Banner -->
 <p align="center">
   <img src="https://github.com/user-attachments/assets/78f51025-1027-4c9f-a201-e15a1e684548" alt="header" width="100%" />
